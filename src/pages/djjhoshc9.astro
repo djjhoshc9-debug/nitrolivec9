@@ -58,157 +58,124 @@ const mixes = [
 <body>
   <main class="wrapper">
     <header class="profile-header">
-      <div class="brand">Nitro Live <span>C9</span></div>
-      <h1>DJ Jhosh <span>C9</span></h1>
-      <p>Escucha y descarga todos mis mixes oficiales</p>
-      <!-- SECCIÓN DE REDES SOCIALES -->
-<div class="social-wrapper">
-  
-  <!-- Redes Personales -->
-  <div class="social-group">
-    <span class="social-label">Redes Personales — @DjJhoshC9</span>
-    <div class="social-buttons">
-      <a href="https://instagram.com/djjhoshc9" target="_blank" rel="noopener noreferrer" class="social-btn ig" aria-label="Instagram Personal">
-        <svg viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-width="2" fill="none"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line></svg>
-        <span>Instagram</span>
-      </a>
+      <div class="profile-main">
+        <div class="brand">Nitro Live <span>C9</span></div>
+        <h1>DJ Jhosh <span>C9</span></h1>
+        <p>Escucha y descarga todos mis mixes oficiales</p>
 
-      <a href="https://tiktok.com/@djjhoshc9" target="_blank" rel="noopener noreferrer" class="social-btn tt" aria-label="TikTok Personal">
-        <svg viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-width="2" fill="none"><path d="M9 12a4 4 0 1 0 4 4V4a5 5 0 0 0 5 5"></path></svg>
-        <span>TikTok</span>
-      </a>
+        <button class="share-btn" type="button" id="sharePage">
+          <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="18" cy="5" r="3"></circle>
+            <circle cx="6" cy="12" r="3"></circle>
+            <circle cx="18" cy="19" r="3"></circle>
+            <path d="m8.7 10.7 6.6-4.4M8.7 13.3l6.6 4.4"></path>
+          </svg>
+          <span>Compartir</span>
+        </button>
+      </div>
 
-      <a href="https://youtube.com/@djjhoshc9" target="_blank" rel="noopener noreferrer" class="social-btn yt" aria-label="YouTube Personal">
-        <svg viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-width="2" fill="none"><path d="M22.54 6.42a2.78 2.78 0 0 0-1.94-2C18.88 4 12 4 12 4s-6.88 0-8.6.46a2.78 2.78 0 0 0-1.94 2A29 29 0 0 0 1 11.75a29 29 0 0 0 .46 5.33A2.78 2.78 0 0 0 3.4 19c1.72.46 8.6.46 8.6.46s6.88 0 8.6-.46a2.78 2.78 0 0 0 1.94-2 29 29 0 0 0 .46-5.25 29 29 0 0 0-.46-5.33z"></path><polygon points="9.75 15.02 15.5 11.75 9.75 8.48 9.75 15.02"></polygon></svg>
-        <span>YouTube</span>
-      </a>
-
-      <a href="https://facebook.com/djjhoshc9" target="_blank" rel="noopener noreferrer" class="social-btn fb" aria-label="Facebook Personal">
-        <svg viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-width="2" fill="none"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"></path></svg>
-        <span>Facebook</span>
-      </a>
-    </div>
-  </div>
-
-</div>
-
+      <nav class="profile-socials" aria-label="Redes sociales de DJ Jhosh C9">
+        <a href="https://instagram.com/djjhoshc9" target="_blank" rel="noopener noreferrer" class="social-btn ig" aria-label="Instagram">
+          <svg viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-width="2" fill="none" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line></svg>
+          <span>Instagram</span>
+        </a>
+        <a href="https://tiktok.com/@djjhoshc9" target="_blank" rel="noopener noreferrer" class="social-btn tt" aria-label="TikTok">
+          <svg viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-width="2" fill="none" aria-hidden="true"><path d="M9 12a4 4 0 1 0 4 4V4a5 5 0 0 0 5 5"></path></svg>
+          <span>TikTok</span>
+        </a>
+        <a href="https://youtube.com/@djjhoshc9" target="_blank" rel="noopener noreferrer" class="social-btn yt" aria-label="YouTube">
+          <svg viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-width="2" fill="none" aria-hidden="true"><path d="M22.54 6.42a2.78 2.78 0 0 0-1.94-2C18.88 4 12 4 12 4s-6.88 0-8.6.46a2.78 2.78 0 0 0-1.94 2A29 29 0 0 0 1 11.75a29 29 0 0 0 .46 5.33A2.78 2.78 0 0 0 3.4 19c1.72.46 8.6.46 8.6.46s6.88 0 8.6-.46a2.78 2.78 0 0 0 1.94-2 29 29 0 0 0 .46-5.25 29 29 0 0 0-.46-5.33z"></path><polygon points="9.75 15.02 15.5 11.75 9.75 8.48 9.75 15.02"></polygon></svg>
+          <span>YouTube</span>
+        </a>
+        <a href="https://facebook.com/djjhoshc9" target="_blank" rel="noopener noreferrer" class="social-btn fb" aria-label="Facebook">
+          <svg viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-width="2" fill="none" aria-hidden="true"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"></path></svg>
+          <span>Facebook</span>
+        </a>
+      </nav>
     </header>
 
-    <section class="mix-grid">
+    <section class="mix-grid" aria-label="Mixes de DJ Jhosh C9">
       {mixes.map((mix) => (
         <article class="mix-card">
           <img src={mix.cover} alt={mix.title} class="mix-cover" loading="lazy" />
           <div class="mix-info">
             <h2>{mix.title}</h2>
-            
-            <!-- Reproductor de audio -->
-            
-<div class="custom-audio-player">
 
-  <audio preload="none" class="audio-player">
-    <source src={mix.audioUrl} type="audio/mpeg" />
-  </audio>
+            <div class="custom-audio-player">
+              <audio preload="none" class="audio-player">
+                <source src={mix.audioUrl} type="audio/mpeg" />
+              </audio>
 
-  <button class="play-btn" type="button" aria-label="Reproducir mix">
-    ▶
-  </button>
+              <button class="play-btn" type="button" aria-label="Reproducir mix">
+                <svg class="play-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"></path></svg>
+                <svg class="pause-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 5h4v14H6zM14 5h4v14h-4z"></path></svg>
+              </button>
 
-  <div class="player-controls">
-    <input
-      type="range"
-      class="progress-bar"
-      value="0"
-      min="0"
-      max="100"
-      aria-label="Progreso del mix"
-    />
-
-    <div class="player-time">
-      <span class="current-time">0:00</span>
-      <span class="duration">0:00</span>
-    </div>
-  </div>
-
-</div>
-
-<div class="audio-status" role="status" aria-live="polite"></div>
+              <div class="player-controls">
+                <input
+                  type="range"
+                  class="progress-bar"
+                  value="0"
+                  min="0"
+                  max="100"
+                  aria-label="Progreso del mix"
+                />
+                <div class="player-time">
+                  <span class="current-time">0:00</span>
+                  <span class="duration">0:00</span>
+                </div>
+              </div>
+            </div>
 
             <div class="audio-status" role="status" aria-live="polite"></div>
 
-            <!-- Botón conectado a tu página de descarga PHP -->
             <a href={"https://dl.nitrolivec9.com/?id=" + mix.id} target="_blank" rel="noopener noreferrer" class="btn-download">
-                Descargar MP3
+              Descargar MP3
             </a>
-
           </div>
         </article>
       ))}
     </section>
-    <!-- SECCIÓN DE REDES OFICIALES (ABAJO) -->
-<footer class="official-footer">
-  <div class="social-group">
-    <span class="social-label">Redes Oficiales — Nitro Live C9</span>
-    <div class="social-buttons">
-      <a href="https://instagram.com/nitrolivec9" target="_blank" rel="noopener noreferrer" class="social-btn ig" aria-label="Instagram Nitro Live C9">
-        <svg viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-width="2" fill="none"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line></svg>
-        <span>Instagram</span>
-      </a>
 
-      <a href="https://facebook.com/share/1FFtDLjedD/" target="_blank" rel="noopener noreferrer" class="social-btn fb" aria-label="Facebook Nitro Live C9">
-        <svg viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-width="2" fill="none"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"></path></svg>
-        <span>Facebook</span>
-      </a>
-
-      <a href="https://wa.me/message/J7BEDY5ZTIQSC1" target="_blank" rel="noopener noreferrer" class="social-btn wa" aria-label="WhatsApp Nitro Live C9">
-        <svg viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-width="2" fill="none"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"></path></svg>
-        <span>WhatsApp</span>
-      </a>
-    </div>
-  </div>
-  
-  <a href="https://nitrolivec9.com" class="back-home">← Volver a NitroLiveC9.com</a>
-</footer>
-
+    <footer class="official-footer">
+      <div class="footer-socials">
+        <span class="social-label">Redes Oficiales — Nitro Live C9</span>
+        <div class="footer-social-buttons">
+          <a href="https://instagram.com/nitrolivec9" target="_blank" rel="noopener noreferrer" class="social-btn ig" aria-label="Instagram Nitro Live C9">Instagram</a>
+          <a href="https://facebook.com/share/1FFtDLjedD/" target="_blank" rel="noopener noreferrer" class="social-btn fb" aria-label="Facebook Nitro Live C9">Facebook</a>
+          <a href="https://wa.me/message/J7BEDY5ZTIQSC1" target="_blank" rel="noopener noreferrer" class="social-btn wa" aria-label="WhatsApp Nitro Live C9">WhatsApp</a>
+        </div>
+      </div>
+      <a href="https://nitrolivec9.com" class="back-home">← Volver a NitroLiveC9.com</a>
+    </footer>
   </main>
-
-  <!-- automático AUDIO-->
-  
 
 <script>
 document.addEventListener('DOMContentLoaded', () => {
-
   const players = document.querySelectorAll('.custom-audio-player');
 
-  players.forEach((player) => {
+  const formatTime = (seconds) => {
+    if (!Number.isFinite(seconds)) return '0:00';
+    const min = Math.floor(seconds / 60);
+    const sec = Math.floor(seconds % 60);
+    return min + ':' + String(sec).padStart(2, '0');
+  };
 
+  const updateStatus = (status, message, state) => {
+    status.textContent = message;
+    status.dataset.state = state;
+    status.classList.add('is-visible');
+  };
+
+  players.forEach((player) => {
     const audio = player.querySelector('audio');
     const playBtn = player.querySelector('.play-btn');
     const progress = player.querySelector('.progress-bar');
     const currentTime = player.querySelector('.current-time');
     const duration = player.querySelector('.duration');
-
     const status = player.parentElement.querySelector('.audio-status');
 
-    // Formato de tiempo
-    const formatTime = (seconds) => {
-      if (!Number.isFinite(seconds)) return '0:00';
-
-      const min = Math.floor(seconds / 60);
-      const sec = Math.floor(seconds % 60);
-
-      return min + ':' + String(sec).padStart(2, '0');
-    };
-
-    // Estado del mensaje
-    const updateStatus = (message, state) => {
-      status.textContent = message;
-      status.dataset.state = state;
-      status.classList.add('is-visible');
-    };
-
-    // Botón Play / Pause
     playBtn.addEventListener('click', async () => {
-
       if (!audio.paused) {
         audio.pause();
         return;
@@ -217,110 +184,101 @@ document.addEventListener('DOMContentLoaded', () => {
       try {
         await audio.play();
       } catch (error) {
-        updateStatus(
-          'No se pudo reproducir este mix. Inténtalo nuevamente.',
-          'error'
-        );
+        updateStatus(status, 'No se pudo reproducir este mix. Inténtalo nuevamente.', 'error');
       }
-
     });
 
-    // Icono según reproducción
     audio.addEventListener('play', () => {
-      playBtn.textContent = '⏸';
+      playBtn.classList.add('is-playing');
       playBtn.setAttribute('aria-label', 'Pausar mix');
-
-      updateStatus(
-        'Espera un momento mientras se reproduce el mix...',
-        'loading'
-      );
+      updateStatus(status, 'Espera un momento mientras se reproduce el mix...', 'loading');
     });
 
-    // Mientras carga
     audio.addEventListener('waiting', () => {
-      updateStatus(
-        'Espera un momento mientras se reproduce el mix...',
-        'loading'
-      );
+      updateStatus(status, 'Espera un momento mientras se reproduce el mix...', 'loading');
     });
 
-    // Reproducción confirmada
     audio.addEventListener('playing', () => {
-      updateStatus('Reproduciendo este mix', 'playing');
+      updateStatus(status, 'Reproduciendo este mix', 'playing');
     });
 
-    // Pausa
     audio.addEventListener('pause', () => {
-      playBtn.textContent = '▶';
+      playBtn.classList.remove('is-playing');
       playBtn.setAttribute('aria-label', 'Reproducir mix');
-
       status.classList.remove('is-visible');
     });
 
-    // Datos del audio disponibles
     audio.addEventListener('loadedmetadata', () => {
       duration.textContent = formatTime(audio.duration);
     });
 
-    // Actualizar progreso
     audio.addEventListener('timeupdate', () => {
-
       if (Number.isFinite(audio.duration) && audio.duration > 0) {
         progress.value = (audio.currentTime / audio.duration) * 100;
         currentTime.textContent = formatTime(audio.currentTime);
       }
-
     });
 
-    // Buscar posición en el mix
     progress.addEventListener('input', () => {
-
       if (Number.isFinite(audio.duration) && audio.duration > 0) {
         audio.currentTime = (progress.value / 100) * audio.duration;
       }
-
     });
 
-    // Mix finalizado
     audio.addEventListener('ended', () => {
-      playBtn.textContent = '▶';
+      playBtn.classList.remove('is-playing');
       playBtn.setAttribute('aria-label', 'Reproducir mix');
       progress.value = 0;
       currentTime.textContent = '0:00';
-
-      updateStatus('Mix finalizado', 'ended');
+      updateStatus(status, 'Mix finalizado', 'ended');
     });
 
-    // Error de reproducción
     audio.addEventListener('error', () => {
-      playBtn.textContent = '▶';
+      playBtn.classList.remove('is-playing');
       playBtn.setAttribute('aria-label', 'Reproducir mix');
-
-      updateStatus(
-        'No se pudo reproducir este mix. Inténtalo nuevamente.',
-        'error'
-      );
+      updateStatus(status, 'No se pudo reproducir este mix. Inténtalo nuevamente.', 'error');
     });
-
   });
 
-  // Evitar que se reproduzcan dos mixes simultáneamente
+  // Evita que se reproduzcan dos mixes simultáneamente.
   document.addEventListener('play', (event) => {
-
     if (event.target.tagName !== 'AUDIO') return;
-
     document.querySelectorAll('.custom-audio-player audio').forEach((audio) => {
-      if (audio !== event.target) {
-        audio.pause();
-      }
+      if (audio !== event.target) audio.pause();
     });
-
   }, true);
 
+  // Compartir la página: usa el menú nativo del teléfono o copia el enlace.
+  const shareButton = document.getElementById('sharePage');
+  if (shareButton) {
+    shareButton.addEventListener('click', async () => {
+      const shareData = {
+        title: document.title,
+        text: 'Escucha mis mixes oficiales de DJ Jhosh C9',
+        url: window.location.href
+      };
+
+      try {
+        if (navigator.share) {
+          await navigator.share(shareData);
+        } else if (navigator.clipboard && window.isSecureContext) {
+          await navigator.clipboard.writeText(window.location.href);
+          shareButton.querySelector('span').textContent = 'Enlace copiado';
+          setTimeout(() => {
+            shareButton.querySelector('span').textContent = 'Compartir';
+          }, 2200);
+        } else {
+          window.prompt('Copia el enlace de esta página:', window.location.href);
+        }
+      } catch (error) {
+        if (error.name !== 'AbortError') {
+          window.prompt('Copia el enlace de esta página:', window.location.href);
+        }
+      }
+    });
+  }
 });
 </script>
-
-
 </body>
 </html>
 
@@ -347,8 +305,18 @@ document.addEventListener('DOMContentLoaded', () => {
   }
 
   .profile-header {
-    text-align: center;
-    margin-bottom: 35px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 24px;
+    margin-bottom: 30px;
+    padding: 8px 2px 24px;
+    border-bottom: 1px solid rgba(148, 163, 184, 0.16);
+  }
+
+  .profile-main {
+    flex: 1;
+    min-width: 0;
   }
 
   .brand {
@@ -370,32 +338,96 @@ document.addEventListener('DOMContentLoaded', () => {
   .profile-header p {
     color: #a0a0a0;
     font-size: 0.95rem;
+    margin-bottom: 17px;
   }
+
+  .share-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 9px;
+    padding: 10px 18px;
+    color: #f8fafc;
+    background: rgba(52, 152, 219, 0.12);
+    border: 1px solid #3498db;
+    border-radius: 24px;
+    font-size: 0.9rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background 0.2s ease, transform 0.2s ease;
+  }
+
+  .share-btn:hover {
+    background: #3498db;
+    transform: translateY(-1px);
+  }
+
+  .profile-socials {
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 8px;
+    flex-shrink: 0;
+    width: 142px;
+  }
+
+  .social-btn {
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    gap: 9px;
+    min-height: 38px;
+    padding: 8px 12px;
+    color: #e0e0e0;
+    background-color: #1e1e1e;
+    border: 1px solid #2e2e2e;
+    border-radius: 9px;
+    text-decoration: none;
+    font-size: 0.85rem;
+    font-weight: 500;
+    transition: all 0.2s ease;
+  }
+
+  .social-btn:hover {
+    transform: translateX(-2px);
+    color: #ffffff;
+  }
+
+  .social-btn.ig:hover { border-color: #e1306c; background-color: rgba(225, 48, 108, 0.15); }
+  .social-btn.tt:hover { border-color: #00f2fe; background-color: rgba(0, 242, 254, 0.15); }
+  .social-btn.yt:hover { border-color: #ff0000; background-color: rgba(255, 0, 0, 0.15); }
+  .social-btn.fb:hover { border-color: #1877f2; background-color: rgba(24, 119, 242, 0.15); }
+  .social-btn.wa:hover { border-color: #25d366; background-color: rgba(37, 211, 102, 0.15); }
 
   .mix-grid {
     display: flex;
     flex-direction: column;
-    gap: 20px;
+    gap: 14px;
   }
 
   .mix-card {
     background: rgba(15, 23, 42, 0.85);
     backdrop-filter: blur(10px);
     border: 1px solid #1e293b;
-    border-radius: 16px;
-    padding: 20px;
+    border-radius: 14px;
+    padding: 14px;
     display: flex;
     align-items: center;
-    gap: 20px;
-    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+    gap: 15px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.35);
     transition: border-color 0.2s ease, transform 0.2s ease;
   }
 
+  .mix-card:hover {
+    border-color: #29496d;
+    transform: translateY(-1px);
+  }
+
   .mix-cover {
-    width: 110px;
-    height: 110px;
+    width: 76px;
+    height: 76px;
     object-fit: cover;
-    border-radius: 12px;
+    border-radius: 9px;
     flex-shrink: 0;
     border: 1px solid #333;
   }
@@ -406,131 +438,138 @@ document.addEventListener('DOMContentLoaded', () => {
   }
 
   .mix-info h2 {
-    font-size: 1.1rem;
-    margin-bottom: 12px;
+    font-size: 1.02rem;
+    margin-bottom: 10px;
     line-height: 1.3;
+    overflow-wrap: anywhere;
   }
 
-  
-/* REPRODUCTOR PERSONALIZADO DJ JHOSH C9 */
+  .custom-audio-player {
+    display: flex;
+    align-items: center;
+    gap: 13px;
+    width: 100%;
+    min-height: 54px;
+    padding: 0;
+    margin-bottom: 3px;
+    background: transparent;
+    border: 0;
+  }
 
-.custom-audio-player {
-  display: flex;
-  align-items: center;
-  gap: 12px;
-  width: 100%;
-  height: 48px;
-  padding: 5px 10px;
-  margin-bottom: 3px;
-  background: #0b1120;
-  border: 1px solid #263b5e;
-  border-radius: 7px;
-}
+  .play-btn {
+    width: 48px;
+    height: 48px;
+    min-width: 48px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #3498db;
+    color: #ffffff;
+    border: none;
+    border-radius: 50%;
+    cursor: pointer;
+    transition: background 0.2s ease, transform 0.2s ease;
+    box-shadow: 0 3px 12px rgba(52, 152, 219, 0.22);
+  }
 
-.play-btn {
-  width: 34px;
-  height: 34px;
-  min-width: 34px;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  background: #3498db;
-  color: #ffffff;
-  border: none;
-  border-radius: 5px;
-  font-size: 15px;
-  cursor: pointer;
-  transition: background 0.2s ease;
-}
+  .play-btn:hover {
+    background: #2980b9;
+    transform: scale(1.05);
+  }
 
-.play-btn:hover {
-  background: #2980b9;
-}
+  .play-btn svg {
+    width: 23px;
+    height: 23px;
+    fill: currentColor;
+  }
 
-.player-controls {
-  flex: 1;
-  min-width: 0;
-}
+  .play-btn .pause-icon {
+    display: none;
+  }
 
-.progress-bar {
-  display: block;
-  width: 100%;
-  height: 4px;
-  margin: 5px 0;
-  appearance: none;
-  -webkit-appearance: none;
-  background: #0e4fbe;
-  border-radius: 0;
-  outline: none;
-  cursor: pointer;
-}
+  .play-btn.is-playing .play-icon {
+    display: none;
+  }
 
-.progress-bar::-webkit-slider-thumb {
-  appearance: none;
-  -webkit-appearance: none;
-  width: 10px;
-  height: 10px;
-  background: #e82406;
-  border-radius: 2px;
-  cursor: pointer;
-}
+  .play-btn.is-playing .pause-icon {
+    display: block;
+  }
 
-.progress-bar::-moz-range-thumb {
-  width: 10px;
-  height: 10px;
-  background: #3498db;
-  border: none;
-  border-radius: 2px;
-  cursor: pointer;
-}
+  .player-controls {
+    flex: 1;
+    min-width: 0;
+  }
 
-.player-time {
-  display: flex;
-  justify-content: space-between;
-  color: #94a3b8;
-  font-size: 10px;
-  line-height: 1;
-}
+  .progress-bar {
+    display: block;
+    width: 100%;
+    height: 5px;
+    margin: 7px 0 10px;
+    appearance: none;
+    -webkit-appearance: none;
+    background: #263b5e;
+    border-radius: 10px;
+    outline: none;
+    cursor: pointer;
+  }
 
-/* ESTADO DEL MIX */
+  .progress-bar::-webkit-slider-thumb {
+    appearance: none;
+    -webkit-appearance: none;
+    width: 12px;
+    height: 12px;
+    background: #3498db;
+    border-radius: 50%;
+    cursor: pointer;
+  }
 
-.audio-status {
-  display: block;
-  min-height: 16px;
-  margin: 1px 0 7px;
-  font-size: 12px;
-  line-height: 16px;
-  text-align: left;
-  opacity: 0;
-  visibility: hidden;
-  transition: opacity 0.2s ease;
-}
+  .progress-bar::-moz-range-thumb {
+    width: 12px;
+    height: 12px;
+    background: #3498db;
+    border: none;
+    border-radius: 50%;
+    cursor: pointer;
+  }
 
-.audio-status.is-visible {
-  opacity: 1;
-  visibility: visible;
-}
+  .player-time {
+    display: flex;
+    justify-content: space-between;
+    color: #94a3b8;
+    font-size: 11px;
+    line-height: 1;
+  }
 
-.audio-status[data-state="loading"] {
-  color: #d69b32;
-}
+  .audio-status {
+    display: block;
+    min-height: 17px;
+    margin: 4px 0 7px;
+    font-size: 12px;
+    line-height: 17px;
+    text-align: left;
+    opacity: 0;
+    visibility: hidden;
+    transition: opacity 0.2s ease;
+  }
 
-.audio-status[data-state="playing"] {
-  color: #22a06b;
-}
+  .audio-status.is-visible {
+    opacity: 1;
+    visibility: visible;
+  }
 
-.audio-status[data-state="error"] {
-  color: #dc5555;
-}
+  .audio-status[data-state="loading"] { color: #d69b32; }
+  .audio-status[data-state="playing"] { color: #22a06b; }
+  .audio-status[data-state="error"] { color: #dc5555; }
+  .audio-status[data-state="ended"] { color: #94a3b8; }
 
   .btn-download {
     display: inline-block;
     background-color: #3498db;
     color: #ffffff;
     text-decoration: none;
-    font-size: 0.85rem;
+    font-size: 0.82rem;
     font-weight: 600;
-    padding: 8px 18px;
+    padding: 7px 15px;
     border-radius: 20px;
     transition: background 0.2s;
   }
@@ -538,20 +577,19 @@ document.addEventListener('DOMContentLoaded', () => {
   .btn-download:hover {
     background-color: #2980b9;
   }
-    /* Estilos de los botones sociales */
-  .social-wrapper {
-    display: flex;
-    flex-direction: column;
-    gap: 18px;
-    margin-top: 25px;
-    align-items: center;
+
+  .official-footer {
+    margin-top: 38px;
+    padding-top: 22px;
+    border-top: 1px solid rgba(148, 163, 184, 0.16);
+    text-align: center;
   }
 
-  .social-group {
+  .footer-socials {
     display: flex;
     flex-direction: column;
     align-items: center;
-    gap: 8px;
+    gap: 10px;
   }
 
   .social-label {
@@ -562,39 +600,24 @@ document.addEventListener('DOMContentLoaded', () => {
     font-weight: 600;
   }
 
-  .social-buttons {
+  .footer-social-buttons {
     display: flex;
     flex-wrap: wrap;
     justify-content: center;
-    gap: 10px;
+    gap: 8px;
   }
 
-  .social-btn {
+  .footer-social-buttons .social-btn {
+    min-height: 34px;
+    padding: 7px 12px;
+    border-radius: 20px;
+  }
+
+  .back-home {
     display: inline-flex;
     align-items: center;
-    gap: 8px;
-    background-color: #1e1e1e;
-    color: #e0e0e0;
-    border: 1px solid #2e2e2e;
-    padding: 8px 16px;
-    border-radius: 30px;
-    text-decoration: none;
-    font-size: 0.85rem;
-    font-weight: 500;
-    transition: all 0.2s ease;
-  }
-
-  .social-btn:hover {
-    transform: translateY(-2px);
-    color: #ffffff;
-  }
-.back-home {
-    display: flex;
-    align-items: center;
     justify-content: center;
-    gap: 8px;
-    width: fit-content;
-    margin: 35px auto 10px auto;
+    margin: 25px auto 10px;
     color: #3498db;
     background-color: rgba(52, 152, 219, 0.08);
     border: 1px solid #3498db;
@@ -606,60 +629,129 @@ document.addEventListener('DOMContentLoaded', () => {
     transition: all 0.2s ease;
   }
 
-.back-home:hover {
+  .back-home:hover {
     background-color: #3498db;
     color: #ffffff;
     transform: translateY(-2px);
     box-shadow: 0 4px 15px rgba(52, 152, 219, 0.3);
   }
-  .audio-status {
-  display: block;
-  min-height: 0.2em;
-  margin: 8px 0;
-  font-size: 13px;
-  line-height: 1.4;
-  color: inherit;
-  opacity: 0;
-  visibility: hidden;
-  transition: opacity 0.2s ease;
-}
-
-.audio-status.is-visible {
-  opacity: 1;
-  visibility: visible;
-}
-
-.audio-status[data-state="loading"] {
-  color: #d69b32;
-}
-
-.audio-status[data-state="playing"] {
-  color: #22a06b;
-}
-
-.audio-status[data-state="error"] {
-  color: #dc5555;
-}
-
-
-
-  /* Colores sutiles al pasar el cursor (hover) */
-  .social-btn.ig:hover { border-color: #e1306c; background-color: rgba(225, 48, 108, 0.15); }
-  .social-btn.tt:hover { border-color: #00f2fe; background-color: rgba(0, 242, 254, 0.15); }
-  .social-btn.yt:hover { border-color: #ff0000; background-color: rgba(255, 0, 0, 0.15); }
-  .social-btn.fb:hover { border-color: #1877f2; background-color: rgba(24, 119, 242, 0.15); }
-  .social-btn.wa:hover { border-color: #25d366; background-color: rgba(37, 211, 102, 0.15); }
-
 
   @media (max-width: 600px) {
+    body {
+      padding: 20px 12px;
+    }
+
+    .profile-header {
+      gap: 12px;
+      align-items: flex-start;
+      margin-bottom: 22px;
+    }
+
+    .brand {
+      font-size: 0.88rem;
+    }
+
+    h1 {
+      font-size: 1.55rem;
+    }
+
+    .profile-header p {
+      font-size: 0.82rem;
+      line-height: 1.4;
+    }
+
+    .profile-socials {
+      width: 116px;
+      gap: 6px;
+    }
+
+    .profile-socials .social-btn {
+      min-height: 34px;
+      padding: 6px 8px;
+      gap: 7px;
+      font-size: 0.75rem;
+    }
+
+    .profile-socials .social-btn svg {
+      width: 15px;
+      height: 15px;
+      flex-shrink: 0;
+    }
+
+    .share-btn {
+      padding: 8px 13px;
+      font-size: 0.82rem;
+    }
+
     .mix-card {
-      flex-direction: column;
-      text-align: center;
+      gap: 10px;
+      padding: 11px;
+      border-radius: 12px;
     }
 
     .mix-cover {
-      width: 100px;
-      height: 100px;
+      width: 64px;
+      height: 64px;
+    }
+
+    .mix-info h2 {
+      font-size: 0.9rem;
+      margin-bottom: 7px;
+    }
+
+    .custom-audio-player {
+      gap: 9px;
+      min-height: 44px;
+    }
+
+    .play-btn {
+      width: 42px;
+      height: 42px;
+      min-width: 42px;
+    }
+
+    .play-btn svg {
+      width: 20px;
+      height: 20px;
+    }
+
+    .audio-status {
+      font-size: 11px;
+      line-height: 15px;
+      min-height: 15px;
+    }
+
+    .btn-download {
+      font-size: 0.75rem;
+      padding: 6px 12px;
+    }
+  }
+
+  @media (max-width: 360px) {
+    .profile-socials {
+      width: 104px;
+    }
+
+    .profile-socials .social-btn {
+      font-size: 0.7rem;
+      padding: 5px 6px;
+    }
+
+    .mix-cover {
+      width: 56px;
+      height: 56px;
+    }
+
+    .mix-card {
+      gap: 8px;
+      padding: 9px;
+    }
+
+    .play-btn {
+      width: 38px;
+      height: 38px;
+      min-width: 38px;
     }
   }
 </style>
+
